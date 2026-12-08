@@ -1,5 +1,5 @@
 --[[
-NVIM v0.12.4
+NVIM v0.12.7
 Build type: Release
 LuaJIT 2.1.1774638290
 Run "nvim -V1 -v" for more info
