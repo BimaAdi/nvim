@@ -45,6 +45,7 @@ M.servers = {
         Lua = {},
       },
     },
+    clangd = {},
     gopls = {},
     rust_analyzer = {
       settings = {
