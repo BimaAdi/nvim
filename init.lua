@@ -1,8 +1,7 @@
 --[[
-NVIM v0.12.7
+NVIM v0.13.0
 Build type: Release
-LuaJIT 2.1.1774638290
-Run "nvim -V1 -v" for more info
+LuaJIT 2.1.1795877850
 ]]--
 
 -- Init Lazy Package manager
